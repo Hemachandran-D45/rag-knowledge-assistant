@@ -1,0 +1,44 @@
+[
+  {
+    "content": "VPN Connection: Connect to EMIDS VPN before starting any process. Ensure status is connected.",
+    "error_code": "",
+    "module": "Network",
+    "category": "Process"
+  },
+  {
+    "content": "RDP Login Level 1: Open Remote Desktop and connect to 172.16.113.16 using provided credentials.",
+    "error_code": "",
+    "module": "RDP",
+    "category": "Process"
+  },
+  {
+    "content": "Power Automate Queue Check: Login to Microsoft Power Automate cloud, navigate to Work Queue, and verify if queue is loaded before triggering bot.",
+    "error_code": "",
+    "module": "Power Automate",
+    "category": "Process"
+  },
+  {
+    "content": "Trigger Bot: Once queue is loaded, trigger the bot using the specified flow name.",
+    "error_code": "",
+    "module": "Automation",
+    "category": "Process"
+  },
+  {
+    "content": "HRP Portal Download: Login to HRP Portal, go to Workbasket, select Claim Review Repair, change records to 2000, apply filters and export data.",
+    "error_code": "",
+    "module": "HRP Portal",
+    "category": "Process"
+  },
+  {
+    "content": "Error 129 in ClaimWorkBasket: Click UI element failed. Solution: Ensure UI element is visible, add wait time, and verify selector.",
+    "error_code": "129",
+    "module": "ClaimWorkBasket",
+    "category": "Error"
+  },
+  {
+    "content": "VPN001 Error in Network: VPN not connecting. Solution: Check internet, restart VPN client, and verify credentials.",
+    "error_code": "VPN001",
+    "module": "Network",
+    "category": "Error"
+  }
+]
